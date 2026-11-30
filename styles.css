@@ -613,3 +613,5 @@ footer > p { color: #9da8a5; }
   .rate-card-featured { grid-row: auto; }
   .rate-badge { right: auto; left: clamp(26px, 2.4vw, 36px); }
 }
+
+picture{display:contents}
